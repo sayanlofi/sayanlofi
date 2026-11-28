@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1500&color=FF79C6&center=true&vCenter=true&width=600&lines=Hello!+I'm+Sayan+Chatterjee+🌸;Building+my+life+with+coding;Quiet+Observant+Analytical;Prefer+to+Think+carefully+before+Acting;Grinding+DSA+%26+Leveling+Up+My+Dev+Skills" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1500&color=FF79C6&center=true&vCenter=true&width=600&lines=Hello!+I'm+Sayan+Chatterjee+🌸+Building+my+life+with+coding;Quiet+Observant+Analytical+Prefer+to+Think+carefully+before+Acting;Grinding+DSA+%26+Leveling+Up+My+Dev+Skills" alt="Typing SVG" />
 </p>
 
 <p align="center">
