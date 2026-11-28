@@ -47,12 +47,12 @@ Welcome to my Coding Sketchbook!🔥❄<br> Somewhere between lines of code and 
 
 <p align="center">
   <a href="https://x.com/sayanshin" target="_blank">
-    <img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X (Twitter)" />
+    <img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
   </a>
   <a href="https://www.linkedin.com/in/sayanshin/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your.email@example.com" target="_blank">
+  <a href="mailto:sayanchatterjee.iitjee@gmail.com">
     <img src="https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
@@ -64,5 +64,5 @@ Welcome to my Coding Sketchbook!🔥❄<br> Somewhere between lines of code and 
 </p>
 
 <p align="center">
-  <em>「 If you don’t take risks, you can’t create a future. 」 — Monkey D. Luffy</em> 🏴‍☠️
+  <em>「 If you don’t take risks, you can’t create a future. 」 – Monkey D. Luffy</em> 🏴‍☠️
 </p>
