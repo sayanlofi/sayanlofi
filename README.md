@@ -1,132 +1,117 @@
-<!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=230&section=header&text=Hey%2C%20I'm%20Sayan%20%F0%9F%91%8B&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%E2%80%A2%20DSA%20Grinder%20%E2%80%A2%20Anime%20Lover&descSize=20&descAlignY=58" width="100%" alt="header"/>
+<!-- Animated typing header -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=8A2BE2&center=true&vCenter=true&random=false&width=700&lines=Hi%2C+I'm+Sayanshin+%F0%9F%91%8B;Full-Stack+Learner+%7C+Problem+Solver;Building+with+React%2C+Next.js+%26+TypeScript;Anime+Lover+%F0%9F%8E%8C+%7C+Always+Leveling+Up" alt="Typing SVG" />
 
-<a href="https://github.com/sayanshin">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Learning+something+new+every+single+day+%E2%9C%A8;Building+with+React+%26+Next.js+%E2%9A%A1;Grinding+DSA+in+C%2B%2B+%F0%9F%94%A5;Powered+by+anime+%26+caffeine+%F0%9F%8D%A5%E2%98%95" alt="Typing SVG" />
-</a>
+# ✨ Sayanshin ✨
 
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/Focus-DSA-8A2BE2?style=for-the-badge&logo=leetcode&logoColor=white" alt="DSA" />
+  <img src="https://img.shields.io/badge/Currently-Learning-00C2A8?style=for-the-badge&logo=github&logoColor=white" alt="Learning" />
+  <img src="https://img.shields.io/badge/Vibe-Coding-FF61A6?style=for-the-badge&logo=codeium&logoColor=white" alt="Vibe Coding" />
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=sayanshin&label=Profile%20Views&color=8b5cf6&style=for-the-badge" alt="views"/>
-
-<br/><br/>
-
-<a href="https://x.com/sayanshin">
-  <img src="https://img.shields.io/badge/X-@sayanshin-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
-<a href="https://www.linkedin.com/in/sayanshin/">
-  <img src="https://img.shields.io/badge/LinkedIn-sayanshin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/sayanshin">
-  <img src="https://img.shields.io/badge/GitHub-sayanshin-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa973-4e5b-46d6-8654-1c753ad8b7e1.gif" width="900" alt="animated banner" />
 
 </div>
 
-<br/>
-
-<!-- ============ ABOUT ============ -->
 ## 🌸 About Me
 
-```js
-const sayan = {
+```text
+const sayanshin = {
   role: "Aspiring Full-Stack Developer",
-  currentlyLearning: ["C++", "TypeScript", "JavaScript", "Next.js", "React"],
-  focus: "Data Structures & Algorithms 🧠",
-  alsoKnow: ["Vibe Coding", "Vercel Hosting", "Git Deployments", "Firebase Auth"],
-  loves: ["Anime 🍥", "Clean UI", "Shipping projects", "Late-night coding"],
-  motto: "Never stop leveling up. ⚔️",
+  learning: ["C++", "TypeScript", "JavaScript", "HTML", "React", "Next.js"],
+  focus: "Data Structures & Algorithms",
+  skills: ["Vibe Coding", "Vercel Hosting", "Git Deployments", "Firebase Auth"],
+  anime: "Massive anime lover 🍥",
+  mindset: "Keep building, keep learning, keep leveling up."
 };
 ```
 
-<br/>
-
-<!-- ============ CURRENTLY ============ -->
-## 🌱 What I'm Up To
-
-| 📚 Learning | 🎯 Focusing On | 🚀 Already Using |
-|:--|:--|:--|
-| **C++** | **Data Structures & Algorithms** | **Vibe Coding** |
-| **TypeScript** | Problem solving daily | **Vercel** hosting |
-| **JavaScript** | Writing cleaner code | **Git** deployments & version control |
-| **HTML** | Building real projects | **Firebase** Authentication |
-| **React & Next.js (TS)** | | |
-
-<br/>
-
-<!-- ============ TECH STACK ============ -->
-## 🛠️ Tech Stack
-
 <div align="center">
 
-**💡 Learning & Building**
+### 🚀 Currently on my journey
 
-<img src="https://skillicons.dev/icons?i=cpp,ts,js,html,css,react,nextjs&theme=dark" alt="learning stack"/>
-
-**⚙️ Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=firebase,vercel,git,github,vscode&theme=dark" alt="tools"/>
+I’m strengthening my fundamentals in **C++**, **TypeScript**, **JavaScript**, **HTML**, **React**, and **Next.js**, while focusing deeply on **DSA**.  
+I also enjoy building and deploying projects using **Vercel**, **Git**, and **Firebase Authentication**.
 
 </div>
 
-<br/>
+## 🧠 Tech Arsenal
 
-<!-- ============ STATS ============ -->
+<div align="center">
+
+### Languages & Core
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+### Tools & Deployment
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-8A2BE2?style=for-the-badge&logo=leetcode&logoColor=white)
+
+</div>
+
+## 🎯 What I’m Building Toward
+
+- 📚 Mastering **DSA** and writing cleaner, more efficient code  
+- ⚛️ Creating responsive, modern interfaces with **React** and **Next.js**  
+- 🔐 Working with **Firebase Auth** and scalable web features  
+- ☁️ Deploying projects confidently with **Vercel** and Git-based workflows  
+- 🌱 Turning ideas into real projects through consistent practice  
+
+## 🍥 Anime Mode
+
+<div align="center">
+
+```text
+┌─────────────────────────────────────────────┐
+│  “A lesson without pain is meaningless.”    │
+│                                             │
+│  — Edward Elric, Fullmetal Alchemist        │
+└─────────────────────────────────────────────┘
+```
+
+Anime keeps me inspired to stay disciplined, improve every day, and never give up when a bug refuses to disappear. 🥷
+
+</div>
+
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=sayanshin&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayanshin&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sayanshin&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayanshin&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=sayanshin&theme=tokyonight&hide_border=true&background=0D1117" alt="streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sayanshin&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" width="95%" alt="activity graph"/>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=sayanshin&theme=radical&hide_border=true" alt="GitHub streak" />
 
 </div>
 
-<br/>
-
-<!-- ============ ANIME ============ -->
-## 🍥 Anime Corner
+## 🤝 Connect With Me
 
 <div align="center">
 
-> *"If you don't take risks, you can't create a future."*
-> — **Monkey D. Luffy** 🏴‍☠️
-
-<br/>
-
-<img src="https://img.shields.io/badge/Watching-Always_Something_New-ff6ac1?style=for-the-badge&logo=crunchyroll&logoColor=white" alt="watching"/>
-<img src="https://img.shields.io/badge/Mood-Plus_Ultra!-8b5cf6?style=for-the-badge" alt="mood"/>
-<img src="https://img.shields.io/badge/Level-Grinding_Arc-22d3ee?style=for-the-badge" alt="level"/>
-
-<br/><br/>
-
-*Every bug is a boss fight. Every solved problem is a level up.* ⚔️✨
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sayanshin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayanshin/)
 
 </div>
-
-<br/>
-
-<!-- ============ CONNECT ============ -->
-## 🤝 Let's Connect
 
 <div align="center">
 
-I'm always happy to talk about **code, DSA, web dev, or anime**.
-Reach out on **[X](https://x.com/sayanshin)** or **[LinkedIn](https://www.linkedin.com/in/sayanshin/)**!
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-75b2-4d73-aae1-57c0d1f2cbd0.gif" width="500" alt="animated footer" />
 
-<br/>
+### ✨ Thanks for visiting my profile ✨
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=22D3EE&center=true&vCenter=true&width=520&lines=Thanks+for+stopping+by!+%F0%9F%92%9C;Leave+a+%E2%AD%90+if+you+liked+the+profile!;See+you+in+the+next+commit+%F0%9F%9A%80" alt="footer typing"/>
+**Let’s build something great.** 🚀
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" width="100%" alt="footer"/>
