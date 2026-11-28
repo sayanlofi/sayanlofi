@@ -1,89 +1,69 @@
-# 👋 Hey, I'm Sayan Chatterjee!
+<!-- Header Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hello%20World!%20I'm%20Sayanshin&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" />
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer+%F0%9F%9A%80;Learning.+Building.+Improving.+%F0%9F%94%A5;C%2B%2B+%7C+JavaScript+%7C+TypeScript;Anime+Enthusiast+%E2%9C%A8" alt="Typing SVG" />
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Welcome%20to%20my%20space&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
-</p>
-
-### 🌌 About Me
-
-- 💻 Aspiring Software Developer with a passion for technology.
-- 🚀 Currently exploring **C++, JavaScript, TypeScript, HTML, React & Next.js**.
-- 🧠 Focusing on **Data Structures & Algorithms (DSA)** and strengthening my problem-solving skills.
-- 🛠️ Experienced with AI-assisted development (Vibe Coding), Git, deployment workflows and Vercel hosting.
-- 🔥 Exploring Firebase Authentication and modern web development.
-- 🎯 Always experimenting, building projects and learning something new.
-- 🎌 Anime enthusiast — because not every adventure happens in the real world!
-
-> "A little progress every day adds up to big results."
-
----
-
-### ⚡ Tech Stack & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,js,ts,html,css,react,nextjs,firebase,git,github,vercel,vscode&perline=6" />
-</p>
-
-### 🧠 Currently Working On
-
-- Strengthening C++ fundamentals.
-- Mastering DSA and problem-solving.
-- Learning modern JavaScript and TypeScript.
-- Exploring React and Next.js.
-- Building creative projects with AI-assisted development.
-- Understanding authentication, backend integration and deployment.
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&border_radius=12" width="70%" />
-</p>
-
-### 🐍 My Contribution Journey
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-</p>
-
-### 🎌 Beyond the Code
-
-<p align="center">
-  <img src="https://media.giphy.com/media/13znec2FaeHTna/giphy.gif" width="280" alt="Anime coding inspiration" />
-</p>
-
-**Anime lover. Tech explorer. Dream chaser.**
-
-Always inspired by stories of determination, growth, and never giving up.
-
----
-
-### 🌐 Let's Connect!
-
-<p align="center">
-  <a href="https://x.com/sayanshin">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+<!-- Introduction with Anime GIF -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Frontend+Developer+in+Training;Anime+Enthusiast+%F0%9F%8E%8C;DSA+Problem+Solver;Future+Full+Stack+Wizard" alt="Typing SVG" />
   </a>
-  <a href="https://www.linkedin.com/in/sayanshin/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</div>
+
+<div align="center">
+  <img align="right" width="380" src="https://media.tenor.com/qJ5evVs-_uUAAAAC/hello-anime.gif" alt="Anime Hello" />
+  
+  ### 👋 About Me
+  I am a passionate learner currently navigating the vast world of **Web Development** and **Computer Science**. 
+  
+  *   🚀 Currently mastering: **C++, TypeScript, JavaScript, Next.js, and React**.
+  *   🧠 Deep diving into: **Data Structures & Algorithms (DSA)**.
+  *   ⚡ Skills: **Vibe Coding, Vercel Hosting, Git/GitHub Deployments, Firebase Auth**.
+  *   🍥 Fun Fact: I believe every great developer needs a "Main Character" energy—and mine comes from **Anime**!
+
+  <br/>
+  
+  ### 🔗 Connect with Me
+  <a href="https://x.com/sayanshin" target="_blank">
+    <img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://www.linkedin.com/in/sayanshin/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-</p>
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=00F7FF&style=flat-square" />
-</p>
+<br/>
+<br/>
 
-<h3 align="center">⭐ Thanks for visiting my profile! Keep building, keep exploring. 🚀</h3>
+<!-- Tech Stack -->
+<div align="center">
+  <h2>🛠️ Tech Stack & Tools</h2>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,ts,js,html,css,react,nextjs,firebase,vercel,git,github,vscode&theme=dark" />
+  </a>
+</div>
 
-<p align="center">
-  <i>"The journey of a thousand miles begins with a single step."</i>
-</p>
+<br/>
+
+<!-- GitHub Stats & Streaks -->
+<div align="center">
+  <h2>⚡ My GitHub Stats</h2>
+  <div style="display: flex; justify-content: center; gap: 20px;">
+    <img src="https://github-readme-stats.vercel.app/api?username=sayanshin&show_icons=true&theme=radical&border_radius=10&hide_border=true" alt="Sayanshin's GitHub Stats" width="48%" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=sayanshin&theme=radical&border_radius=10&hide_border=true" alt="Sayanshin's Streak" width="48%" />
+  </div>
+</div>
+
+<br/>
+
+<!-- Quote -->
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
+</div>
+
+<br/>
+
+<!-- Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+</div>
