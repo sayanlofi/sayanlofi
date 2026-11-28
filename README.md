@@ -10,9 +10,6 @@
     <a href="https://github.com/sayanshin?tab=followers">
       <img src="https://img.shields.io/github/followers/sayanshin?style=for-the-badge&color=1E293B&labelColor=0F172A&logo=github" alt="Followers" />
     </a>
-    <a href="https://instagram.com/sayan.lofi">
-      <img src="https://img.shields.io/badge/Instagram-@sayan.lofi-E1306C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-    </a>
   </p>
 
 </div>
