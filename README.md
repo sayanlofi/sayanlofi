@@ -30,13 +30,12 @@ Welcome to my Coding Sketchbook!🔥❄<br> Somewhere between lines of code and 
 
 ### 📊 **GitHub Stats & Activity**
 <p align="center">
-  <!-- Replace 'YOUR_GITHUB_USERNAME' with your actual GitHub username -->
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&title_color=FF79C6&icon_color=8BE9FD&text_color=F8F8F2&bg_color=0D1117&hide_border=true" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&title_color=FF79C6&text_color=F8F8F2&bg_color=0D1117&hide_border=true" alt="Top Languages" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sayanshin&show_icons=true&theme=transparent&title_color=FF79C6&icon_color=8BE9FD&text_color=F8F8F2&bg_color=0D1117&hide_border=true" alt="GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayanshin&layout=compact&theme=transparent&title_color=FF79C6&text_color=F8F8F2&bg_color=0D1117&hide_border=true" alt="Top Languages" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sayanshin&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" width="100%" />
 </p>
 
 ---
