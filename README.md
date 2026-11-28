@@ -1,65 +1,89 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1500&color=FF79C6&center=true&vCenter=true&width=600&lines=Kon'nichiwa!+I'm+Sayan+Shin+🌸;Building+the+web+with+code+and+a+touch+of+anime+magic;Grinding+DSA+%26+Leveling+Up+My+Dev+Skills" alt="Typing SVG" />
-</p>
+# 👋 Hey, I'm Sayan Chatterjee!
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer+%F0%9F%9A%80;Learning.+Building.+Improving.+%F0%9F%94%A5;C%2B%2B+%7C+JavaScript+%7C+TypeScript;Anime+Enthusiast+%E2%9C%A8" alt="Typing SVG" />
 
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3R6eW50b3B6eW50b3B6eW50b3B6eW50b3B6eW50b3B6eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif" alt="Coding Animation" width="100%" />
-  <!-- Alternative cozy anime lofi gif: https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXN6aW0zYm56aW0zYm56aW0zYm56aW0zYm56aW0zYm56aW0zYm56aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MDJ9IbxxvDUQM/giphy.gif -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Welcome%20to%20my%20space&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 </p>
+
+### 🌌 About Me
+
+- 💻 Aspiring Software Developer with a passion for technology.
+- 🚀 Currently exploring **C++, JavaScript, TypeScript, HTML, React & Next.js**.
+- 🧠 Focusing on **Data Structures & Algorithms (DSA)** and strengthening my problem-solving skills.
+- 🛠️ Experienced with AI-assisted development (Vibe Coding), Git, deployment workflows and Vercel hosting.
+- 🔥 Exploring Firebase Authentication and modern web development.
+- 🎯 Always experimenting, building projects and learning something new.
+- 🎌 Anime enthusiast — because not every adventure happens in the real world!
+
+> "A little progress every day adds up to big results."
 
 ---
 
-### 🌸 **About Me**
-Welcome to my digital dojo! 🥷 I’m a passionate developer who believes that clean code and creative vibes go hand in hand. When I'm not debugging, you can find me immersed in the world of anime, drawing inspiration from its storytelling and aesthetics to fuel my development journey.
+### ⚡ Tech Stack & Tools
 
-- 🌱 **Currently Learning:** `C++` · `TypeScript` · `JavaScript` · `HTML` · `Next.js` · `React`
-- 🎯 **Main Focus:** Grinding **Data Structures & Algorithms (DSA)** to build a rock-solid foundation.
-- ⚡ **Already in my toolkit:** Vibe Coding ✨, Vercel Hosting, Git Deployment Controls, and Firebase Auth.
-- 💬 **Ask me about:** Web development, anime recommendations, or how to maintain the perfect coding vibe!
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,js,ts,html,css,react,nextjs,firebase,git,github,vercel,vscode&perline=6" />
+</p>
+
+### 🧠 Currently Working On
+
+- Strengthening C++ fundamentals.
+- Mastering DSA and problem-solving.
+- Learning modern JavaScript and TypeScript.
+- Exploring React and Next.js.
+- Building creative projects with AI-assisted development.
+- Understanding authentication, backend integration and deployment.
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&border_radius=12" width="70%" />
+</p>
+
+### 🐍 My Contribution Journey
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+</p>
+
+### 🎌 Beyond the Code
+
+<p align="center">
+  <img src="https://media.giphy.com/media/13znec2FaeHTna/giphy.gif" width="280" alt="Anime coding inspiration" />
+</p>
+
+**Anime lover. Tech explorer. Dream chaser.**
+
+Always inspired by stories of determination, growth, and never giving up.
 
 ---
 
-### 🛠️ **Tech Stack & Tools**
+### 🌐 Let's Connect!
+
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,ts,js,html,react,nextjs,git,firebase,vercel&theme=dark&perline=7" alt="Tech Stack" />
+  <a href="https://x.com/sayanshin">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/sayanshin/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
----
-
-### 📊 **GitHub Stats & Activity**
 <p align="center">
-  <!-- Replace 'YOUR_GITHUB_USERNAME' with your actual GitHub username -->
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&title_color=FF79C6&icon_color=8BE9FD&text_color=F8F8F2&bg_color=0D1117&hide_border=true" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&title_color=FF79C6&text_color=F8F8F2&bg_color=0D1117&hide_border=true" alt="Top Languages" width="49%" />
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=00F7FF&style=flat-square" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" width="100%" />
-</p>
-
----
-
-### 🌐 **Let's Connect!**
-<p align="center">
-  <a href="https://x.com/sayanshin" target="_blank">
-    <img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X (Twitter)" />
-  </a>
-  <a href="https://www.linkedin.com/in/sayanshin/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:your.email@example.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
----
+<h3 align="center">⭐ Thanks for visiting my profile! Keep building, keep exploring. 🚀</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient:FF79C6,8BE9FD&height=100&section=footer" width="100%" />
-</p>
-
-<p align="center">
-  <em>「 If you don’t take risks, you can’t create a future. 」 — Monkey D. Luffy</em> 🏴‍☠️
+  <i>"The journey of a thousand miles begins with a single step."</i>
 </p>
