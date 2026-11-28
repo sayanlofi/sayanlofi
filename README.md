@@ -47,10 +47,10 @@ Somewhere between lines of code and endless possibilities, I found something wor
 ### 🌐 Let's Connect
 
 <p align="center">
-  <a href="https://x.com/sayanshin" target="_blank">
+  <a href="https://x.com/sayanlofi" target="_blank">
     <img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
   </a>
-  <a href="https://www.linkedin.com/in/sayanshin/" target="_blank">
+  <a href="https://www.linkedin.com/in/sayanlofi/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:sayanchatterjee.iitjee@gmail.com">
@@ -68,5 +68,5 @@ Somewhere between lines of code and endless possibilities, I found something wor
 </p>
 
 <p align="center">
-  <em>「 If you don’t take risks, you can’t create a future. 」 – Monkey D. Luffy</em> 🏴‍☠️
+  <em>「 Most good programmers do programming not because they expect to get paid or get adulation by the public, but because it is fun to program. 」 – Linus Torvalds</em> 🔥
 </p>
