@@ -39,11 +39,12 @@ Welcome to my Coding Sketchbook!🔥❄<br> Somewhere between lines of code and 
 </p>
 
 ---
+### 🌐 **Let's Connect!**
+
 <p align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXN6aW0zYm56aW0zYm56aW0zYm56aW0zYm56aW0zYm56aW0zYm56aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MDJ9IbxxvDUQM/giphy.gif" alt="Coding Animation" width="100%" />
 </p>  
 
-### 🌐 **Let's Connect!**
 <p align="center">
   <a href="https://x.com/sayanshin" target="_blank">
     <img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X (Twitter)" />
