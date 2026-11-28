@@ -59,14 +59,11 @@ Somewhere between lines of code and endless possibilities, I found something wor
 </p>
 
 ---
+
 <p align="center">
-  <img src="https://media1.tenor.com/m/e_J2MzCNZXAAAAAd/cat-sulk-cat-sad.gif" alt="Coding Animation" width="25%" />
+  <code>$ status: open_to_collaborate --focus="DSA & Full-Stack Engineering"</code>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient:FF79C6,8BE9FD&height=100&section=footer" width="100%" />
-</p>
-
-<p align="center">
-  <em>「 If you don’t take risks, you can’t create a future. 」 – Monkey D. Luffy</em> 🏴‍☠️
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient:FF79C6,8BE9FD&height=4&section=footer" width="100%" />
 </p>
