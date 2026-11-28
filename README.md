@@ -35,7 +35,7 @@ Welcome to my Coding Sketchbook!🔥❄<br> Somewhere between lines of code and 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sayanshin&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sayanshin&theme=dracula" alt="Activity Graph" width="100%" />
 </p>
 
 ---
