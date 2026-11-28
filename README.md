@@ -17,7 +17,7 @@
 
 ## 🌸 About Me
 
-```text
+text
 const sayanshin = {
   role: "Aspiring Full-Stack Developer",
   learning: ["C++", "TypeScript", "JavaScript", "HTML", "React", "Next.js"],
@@ -26,7 +26,7 @@ const sayanshin = {
   anime: "Massive anime lover 🍥",
   mindset: "Keep building, keep learning, keep leveling up."
 };
-```
+
 
 <div align="center">
 
@@ -74,13 +74,13 @@ I also enjoy building and deploying projects using **Vercel**, **Git**, and **Fi
 
 <div align="center">
 
-```text
+text
 ┌─────────────────────────────────────────────┐
 │  “A lesson without pain is meaningless.”    │
 │                                             │
 │  — Edward Elric, Fullmetal Alchemist        │
 └─────────────────────────────────────────────┘
-```
+
 
 Anime keeps me inspired to stay disciplined, improve every day, and never give up when a bug refuses to disappear. 🥷
 
