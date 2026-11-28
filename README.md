@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3R6eW50b3B6eW50b3B6eW50b3B6eW50b3B6eW50b3B6eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif" alt="Coding Animation" width="50%" />
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3R6eW50b3B6eW50b3B6eW50b3B6eW50b3B6eW50b3B6eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif" alt="Coding Animation" width="80%" />
 </p>
 
 ---
