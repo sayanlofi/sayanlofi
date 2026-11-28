@@ -59,6 +59,9 @@ Somewhere between lines of code and endless possibilities, I found something wor
 </p>
 
 ---
+<p align="center">
+  <img src="https://tenor.com/kNVKMty2GLk.gif" alt="Coding Animation" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient:FF79C6,8BE9FD&height=100&section=footer" width="100%" />
