@@ -10,7 +10,7 @@
 ---
 
 ### 🌸 **About Me**
-Welcome to my Coding Sketchbook! 🔥 ❄ Somewhere between lines of code and endless possibilities, I found something worth falling in love with. Every keystroke tells a story, every bug teaches a lesson, and every project feels like another chapter of a never-ending love story with technology. 💖
+Welcome to my Coding Sketchbook!🔥❄<br> Somewhere between lines of code and endless possibilities, I found something worth falling in love with. Every keystroke tells a story, every bug teaches a lesson, and every project feels like another chapter of a never-ending love story with technology. 💖
 
 - 🌱 **Currently Learning:** `C++` · `TypeScript` · `JavaScript` · `HTML` · `Next.js` · `React`
 - 🎯 **Main Focus:** Grinding **Data Structures & Algorithms (DSA)** to build a rock-solid foundation.
