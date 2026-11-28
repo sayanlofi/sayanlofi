@@ -10,13 +10,14 @@
 ---
 
 ### 🌸 **About Me**
-Welcome to my digital dojo! 🥷 I’m a passionate developer who believes that clean code and creative vibes go hand in hand. When I'm not debugging, you can find me immersed in the world of anime, drawing inspiration from its storytelling and aesthetics to fuel my development journey.
+Welcome to my Coding Sketchbook! 💖 
+Somewhere between lines of code and endless possibilities, I found something worth falling in love with. Every keystroke tells a story, every bug teaches a lesson, and every project feels like another chapter of a never-ending love story with technology. ❤️
 
 - 🌱 **Currently Learning:** `C++` · `TypeScript` · `JavaScript` · `HTML` · `Next.js` · `React`
 - 🎯 **Main Focus:** Grinding **Data Structures & Algorithms (DSA)** to build a rock-solid foundation.
 - ⚡ **Already in my toolkit:** Vibe Coding ✨, Vercel Hosting, Git Deployment Controls, and Firebase Auth.
-- 💬 **Ask me about:** Web development, anime recommendations, or how to maintain the perfect coding vibe!
-
+- 🎶 **Always experimenting** Web development, anime recommendations, or how to maintain the perfect coding vibe!
+- 🎌 **Anime enthusiast** — because not every adventure happens in the real world!
 ---
 
 ### 🛠️ **Tech Stack & Tools**
