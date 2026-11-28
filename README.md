@@ -60,7 +60,7 @@ Somewhere between lines of code and endless possibilities, I found something wor
 
 ---
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXN6aW0zYm56aW0zYm56aW0zYm56aW0zYm56aW0zYm56aW0zYm56aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MDJ9IbxxvDUQM/giphy.gif" alt="Coding Animation" width="100%" />
+  <img src="https://media1.tenor.com/m/e_J2MzCNZXAAAAAd/cat-sulk-cat-sad.gif" alt="Coding Animation" width="25%" />
 </p>
 
 <p align="center">
