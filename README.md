@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1500&color=FF79C6&center=true&vCenter=true&width=600&lines=Hello!+I'm+Sayan+Chatterjee+%F0%9F%8C%B8;Building+my+life+with+coding%E2%9C%A8;Quiet+%C2%B7+Observant+%C2%B7+Analytical;Grinding+DSA+%26+Leveling+Up+Dev+Skills" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=FF79C6&center=true&vCenter=true&width=600&lines=Hello!+I'm+Sayan+Chatterjee+%F0%9F%8C%B8;Building+my+life+with+coding%E2%9C%A8;Quiet+%C2%B7+Observant+%C2%B7+Analytical;Grinding+DSA+%26+Leveling+Up+Dev+Skills" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3R6eW50b3B6eW50b3B6eW50b3B6eW50b3B6eW50b3B6eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif" alt="Coding Animation" width="80%" />
+  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Coding Animation" width="80%" />
 </p>
 
 ---
@@ -34,8 +34,8 @@ Somewhere between lines of code and endless possibilities, I found something wor
 ### 📊 GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sayanlofi&show_icons=true&theme=transparent&title_color=FF79C6&icon_color=8BE9FD&text_color=F8F8F2&bg_color=0D1117&hide_border=true" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayanlofi&layout=compact&theme=transparent&title_color=FF79C6&text_color=F8F8F2&bg_color=0D1117&hide_border=true" alt="Top Languages" width="49%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=sayanlofi&show_icons=true&theme=transparent&title_color=FF79C6&icon_color=8BE9FD&text_color=F8F8F2&bg_color=0D1117&hide_border=true" alt="GitHub Stats" width="49%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sayanlofi&layout=compact&theme=transparent&title_color=FF79C6&text_color=F8F8F2&bg_color=0D1117&hide_border=true" alt="Top Languages" width="49%" />
 </p>
 
 <p align="center">
@@ -61,7 +61,7 @@ Somewhere between lines of code and endless possibilities, I found something wor
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient:FF79C6,8BE9FD&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF79C6,100:8BE9FD&height=100&section=footer" width="100%" />
 </p>
 
 <p align="center">
