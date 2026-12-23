@@ -73,6 +73,6 @@
 
 ### 📫 Reach Me
 
-- **Email:** YOUR.EMAIL@gmail.com · **Fastest:** [LinkedIn DM](https://www.linkedin.com/in/sayanlofi/)
+- **Email:** sayanchatterjee.iitjee@gmail.com · **Fastest:** [LinkedIn DM](https://www.linkedin.com/in/sayanlofi/)
 - Hiring SDE interns? My [resume](RESUME_LINK) is one click away.
 - Engineer reading this? Roast my pinned repos in the issues — I ship fixes fast.
