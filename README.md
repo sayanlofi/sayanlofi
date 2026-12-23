@@ -1,12 +1,10 @@
 <!--
-  PRIVATE TODO (invisible to visitors):
-  1. Swap the Resume badge + the resume line at the bottom to your direct PDF/Drive URL.
-  2. Add SabarKotha's live link in its table row once deployed.
-  3. Hero images are auto screenshots of your live apps (first load can be gray for a minute, then cached).
-     Upgrade: record a 10 sec GIF of Badamtala's opening film (ScreenToGif on Windows / Kap on Mac,
-     under 3 MB), commit it to the repo, and replace the left img src with its raw GitHub URL.
-  4. LeetCode: at 200+ solved and a contest rating, switch ext=heatmap to ext=contest, widen the card,
-     move the section above Consistency, and add a line linking your dsa-cpp notes repo.
+  PRIVATE TODO LIST (invisible to visitors):
+  1. Resume badge + the resume line at the bottom: swap in your direct PDF/Drive link
+     (the same URL your portfolio's Resume button opens).
+  2. SabarKotha row: add its live demo link next to Source when deployed.
+  3. Re-add the LeetCode section (snippet at the bottom) at ~200+ solved + a contest rating.
+  4. Re-add Open Source / Write-ups (snippets at the bottom) the day you earn them.
 -->
 
 <p align="center">
@@ -28,13 +26,7 @@
 
 <p align="center">CS undergrad · West Bengal, India — I ship bilingual, mobile-first web products and sharpen DSA in C++.</p>
 
-> **⚡ For recruiters (10 seconds):** [Portfolio + Resume](https://sayanlofi.vercel.app) · Best work: **[Badamtala](https://badamtala.vercel.app)** & **[AniTalks](https://anitalks.vercel.app)** — both live in production · **Open to SDE internships & first-year engineering programs.**
-
-<p align="center">
-  <a href="https://badamtala.vercel.app"><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fbadamtala.vercel.app%2F?w=1200&h=800" width="49%" alt="Badamtala — live app" /></a>
-  <a href="https://anitalks.vercel.app"><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fanitalks.vercel.app%2F?w=1200&h=800" width="49%" alt="AniTalks — live app" /></a>
-</p>
-<p align="center"><sub>⬆️ Not mockups — both deployed and maintained by me. Click either to open the live app.</sub></p>
+> **⚡ For recruiters (10 seconds):** [Portfolio + Resume](https://sayanlofi.vercel.app) · Best work: **[Badamtala](https://badamtala.vercel.app)** & **[AniTalks](https://anitalks.vercel.app)** — both live in production · **Open to SDE internships.**
 
 ---
 
@@ -73,13 +65,6 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sayanlofi&theme=github-compact&hide_border=true" alt="Contribution graph" width="100%" />
 </p>
 
-### 📈 The Grind, in Public
-
-<p align="center">
-  <a href="https://leetcode.com/u/sayanlofi/"><img src="https://leetcard.jacoblin.cool/sayanlofi?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode — live progress" width="420" /></a>
-</p>
-<p align="center"><sub>Early days of the C++ grind — this card updates live as I solve. Check back in six months.</sub></p>
-
 ---
 
 ### 📫 Reach Me
@@ -92,8 +77,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79C0FF,100:58A6FF&height=110&section=footer" width="100%" alt="" />
 </p>
 
-<!--
   PARKED SECTIONS. Uncomment and fill with REAL data only when earned:
+
+  ### 🧠 Problem Solving (C++)   [re-add at ~200+ solved + contest rating]
+  <img src="https://leetcard.jacoblin.cool/sayanlofi?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode stats" width="450" />
+  - **N problems** solved · contest rating **R** · patterns & complexity notes: [dsa-cpp](https://github.com/sayanlofi/dsa-cpp)
 
   ### 🌍 Open Source. Merged, Not Planned   [re-add on first merged PR]
   | Repo | Merged PR | What I fixed |
@@ -102,4 +90,3 @@
 
   ### ✍️ Engineering Write-ups   [re-add after first post on dev.to]
   - [How I keep a festive UI smooth on budget Androids](url)
--->
