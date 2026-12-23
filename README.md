@@ -47,7 +47,7 @@
 
 </details>
 
-<img align="right" width="320" src="https://raw.githubusercontent.com/sayanlofi/sayanlofi/main/hacker.gif" alt="Animated hooded coder" />
+<img align="right" width="360" src="https://raw.githubusercontent.com/sayanlofi/sayanlofi/main/code.gif" alt="Code editor typing Sayan’s profile" />
 
 ### 👋 About me
 
@@ -72,12 +72,6 @@
 <sub>Learning next: Node.js · PostgreSQL · Docker</sub>
 
 </div>
-
-<h2 align="center">🧩 LeetCode</h2>
-
-<p align="center">
-  <a href="https://leetcode.com/u/sayanlofi/"><img src="https://leetcard.jacoblin.cool/sayanlofi?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="500" /></a>
-</p>
 
 <h2 align="center">🐍 Contributions</h2>
 
