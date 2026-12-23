@@ -13,6 +13,8 @@
   <a href="https://x.com/sayanlofi"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
+<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding animation" />
+
 ### 👋 About
 
 Incoming CS undergraduate from West Bengal. I learn by shipping: my projects start from real needs, such as my family's Durga Puja and a local puja committee.
@@ -26,10 +28,24 @@ A family scrapbook for our Durga Puja, with Google sign-in, admin approval for f
 **[Donate-Tracker](https://github.com/sayanlofi/Donate-Tracker)** · *in progress*
 An open-source donation tracker for puja committees, built around admin approval of each donation.
 
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="300" alt="" /></p>
+
 ### 🛠️ Tools I use
 
 <p>
   <img src="https://skillicons.dev/icons?i=cpp,ts,js,html,css,react,nextjs,firebase,git,github,vercel&theme=dark" alt="C++, TypeScript, JavaScript, HTML, CSS, React, Next.js, Firebase, Git, GitHub, Vercel" />
+</p>
+
+### 🧩 LeetCode
+
+<p align="center">
+  <a href="https://leetcode.com/u/sayanlofi/"><img src="https://leetcard.jacoblin.cool/sayanlofi?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="500" /></a>
+</p>
+
+### 🐍 Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sayanlofi/sayanlofi/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
 </p>
 
 ### 🎯 Now
