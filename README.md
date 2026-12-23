@@ -1,134 +1,94 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1400&color=58A6FF&center=true&vCenter=true&width=700&lines=Sayan+Chatterjee;Computer+Science+Student;C%2B%2B+%2B+DSA+%7C+Full-Stack+Engineering;Building+Systems+That+Scale" alt="Typing SVG" />
-</p>
-
-<h1 align="center">Sayan Chatterjee</h1>
-
-<p align="center">
-  <strong>Computer Science Undergraduate | Software Engineer</strong><br/>
-  West Bengal, India
-</p>
+<!--
+  PRIVATE TODO LIST (invisible to visitors):
+  1. Resume badge + the resume line at the bottom: swap in your direct PDF/Drive link
+     (the same URL your portfolio's Resume button opens).
+  2. SabarKotha row: add its live demo link next to Source when deployed.
+  3. Re-add the LeetCode section (snippet at the bottom) at ~200+ solved + a contest rating.
+  4. Re-add Open Source / Write-ups (snippets at the bottom) the day you earn them.
+-->
 
 <p align="center">
-  <a href="https://sayanlofi.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/sayanlofi/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/sayanlofi/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-  <a href="https://x.com/sayanlofi">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-</p>
-
----
-
-## About Me
-
-I am a computer science student focused on becoming a strong software engineer through:
-
-- Consistent Data Structures & Algorithms practice in C++
-- Building complete, production-style full-stack applications
-- Understanding backend architecture, databases, caching, and scalability
-- Writing maintainable code with clear documentation and reproducible builds
-
-I am seeking **SDE internships and entry-level software engineering opportunities** where I can solve meaningful problems and grow with experienced engineers.
-
----
-
-## Selected Engineering Work
-
-> Pin these three repositories at the top of my GitHub profile. Do not include placeholders in public repos.
-
-| Project | Engineering Highlights | Tech |
-| :--- | :--- | :--- |
-| **[Project Name](https://github.com/sayanlofi/project-repository)** | Live demo, API documentation, authentication, pagination, testing, deployment | `Next.js`, `TypeScript`, `PostgreSQL` |
-| **[Project Name](https://github.com/sayanlofi/project-repository)** | Background jobs, caching, rate limiting, database indexing, Docker setup | `Node.js`, `Redis`, `Docker` |
-| **[DSA / Systems Repository](https://github.com/sayanlofi/repository-name)** | Topic-wise C++ solutions, complexity analysis, important problem patterns | `C++`, `Algorithms` |
-
-For every project, include:
-
-- A clear README with screenshots or demo GIF
-- Setup and deployment instructions
-- Architecture diagram
-- Trade-offs and design decisions
-- Known limitations
-- Automated tests
-- Live deployment or reproducible Docker setup
-- A measurable result such as latency, throughput, test coverage, or active users
-
----
-
-## Current Focus
-
-- **Data Structures & Algorithms:** C++, complexity analysis, pattern recognition
-- **Full-Stack Development:** React, Next.js, TypeScript, REST APIs
-- **Backend Fundamentals:** PostgreSQL, Redis, authentication, indexing, caching
-- **Engineering Practices:** Git, Docker, CI/CD, testing, observability
-- **Systems Design:** Scalability, queues, consistency, fault tolerance
-
----
-
-## Tech Stack
-
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,ts,js,html,css&theme=dark" />
-</p>
-
-### Frameworks & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,postgres,redis,git,docker,githubactions,firebase,vercel&theme=dark" />
-</p>
-
-### Familiar With
-
-`C++` · `JavaScript` · `TypeScript` · `React` · `Next.js` · `Node.js` · `PostgreSQL` · `Redis` · `Firebase` · `Git` · `GitHub` · `Docker` · `Vercel`
-
-### Currently Learning
-
-`System Design` · `Go` · `Kafka` · `AWS` · `gRPC` · `Linux` · `Observability`
-
----
-
-## Problem Solving
-
-- Primary language: **C++**
-- Practice platform: **[LeetCode](https://leetcode.com/u/sayanlofi/)**
-- Solving topics consistently: Arrays, Strings, Recursion, Trees, Graphs, Dynamic Programming
-- Maintaining solutions with clear explanations and complexity analysis
-
-Do not add solved-count badges unless your current count is verified and meaningful. Consistent, high-quality practice matters more than inflated numbers.
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=sayanlofi&show_icons=true&theme=transparent&title_color=58A6FF&icon_color=79C0FF&text_color=E6EDF3&bg_color=0D1117&hide_border=true" width="49%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sayanlofi&layout=compact&theme=transparent&title_color=58A6FF&text_color=E6EDF3&bg_color=0D1117&hide_border=true" width="49%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:79C0FF&height=110&section=header" width="100%" alt="" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sayanlofi&theme=github_dark" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Sayan+Chatterjee;I+build+%26+ship+full-stack+products;C%2B%2B+%7C+TypeScript+%7C+React+%7C+Next.js;Open+to+SDE+Internships" alt="Sayan Chatterjee — intro" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sayanlofi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/sayanlofi/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://sayanlofi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://sayanlofi.vercel.app"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="mailto:sayanchatterjee.iitjee@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://x.com/sayanlofi"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
+
+<p align="center">CS undergrad · West Bengal, India — I ship bilingual, mobile-first web products and sharpen DSA in C++.</p>
+
+> **⚡ For recruiters (10 seconds):** [Portfolio + Resume](https://sayanlofi.vercel.app) · Best work: **[Badamtala](https://badamtala.vercel.app)** & **[AniTalks](https://anitalks.vercel.app)** — both live in production · **Open to SDE internships.**
+
+---
+
+### 🚀 Shipped, Not Planned
+
+| Project | What it does | Stack | Receipts |
+| :--- | :--- | :--- | :--- |
+| **[Badamtala](https://github.com/sayanlofi/Club_Committee_app)** | Digital scrapbook for our festival club — diary-style UI, photo albums, wish wall, fully bilingual (বাংলা / English) | React · TypeScript · Firebase | [Live](https://badamtala.vercel.app) · [Source](https://github.com/sayanlofi/Club_Committee_app) |
+| **[AniTalks](https://github.com/sayanlofi/Anitalks)** | Community platform for anime & gaming fandoms — nested discussions, spoiler tags, polls, character matchups, moderation tools | Next.js · TypeScript · Firebase | [Live](https://anitalks.vercel.app) · [Source](https://github.com/sayanlofi/Anitalks) |
+| **[SabarKotha](https://github.com/sayanlofi/sabarkotha)** | Bengali news & live-streaming platform with a 2.5D parallax reading experience | React · TypeScript · Tailwind | [Source](https://github.com/sayanlofi/sabarkotha) |
+
+### 🔍 Engineering Decisions Worth a Look
+
+- **Performance budget for low-end phones:** adaptive particle counts, animations pause off-screen and on hidden tabs, `prefers-reduced-motion` respected — most of our users are on budget Androids. *(Badamtala)*
+- **Role-based CMS without a custom backend:** public reads, admin-only writes enforced in Firestore security rules; admins edit photos, text and members from the live site. *(Badamtala)*
+- **Community safety by design:** spoiler tags, user blocking & reporting, admin moderation, locked-down Firestore rules. *(AniTalks)*
+- **Bilingual UX:** full Bengali ↔ English switch, not just translated labels. *(Badamtala)*
+
+### 🧰 Tools I Actually Ship With
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,ts,js,react,nextjs,tailwind,threejs,firebase,vite,git,vercel&theme=dark&perline=11" alt="Stack I use in shipped projects" />
+</p>
+<sub>Going deeper: Node.js, PostgreSQL, Docker, system design. Icons get added here only after I ship with them.</sub>
+
+---
+
+### 📊 Consistency
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=sayanlofi&show_icons=true&theme=transparent&title_color=58A6FF&icon_color=79C0FF&text_color=E6EDF3&bg_color=0D1117&hide_border=true" alt="GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=sayanlofi&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sayanlofi&theme=github-compact&hide_border=true" alt="Contribution graph" width="100%" />
 </p>
 
 ---
 
-## Open to Opportunities
+### 📫 Reach Me
 
-I am interested in:
+- **Email:** sayanchatterjee.iitjee@gmail.com · **Fastest:** [LinkedIn DM](https://www.linkedin.com/in/sayanlofi/)
+- Hiring SDE interns? My resume is one click away on my [portfolio](https://sayanlofi.vercel.app).
+- Engineer reading this? Roast my pinned repos in the issues — I ship fixes fast.
 
-- Software Development Engineer Internships
-- Backend / Full-Stack Engineering Internships
-- Product-based engineering teams
-- Remote or hybrid entry-level roles
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79C0FF,100:58A6FF&height=110&section=footer" width="100%" alt="" />
+</p>
 
-**Portfolio:** https://sayanlofi.vercel.app  
-**LinkedIn:** https://www.linkedin.com/in/sayanlofi/  
-**Email:** `add-your-professional-email@example.com`
+<!--
+  PARKED SECTIONS. Uncomment and fill with REAL data only when earned:
 
-If you are working on challenging engineering problems or have an opportunity that matches my profile, I would be glad to connect.
+  ### 🧠 Problem Solving (C++)   [re-add at ~200+ solved + contest rating]
+  <img src="https://leetcard.jacoblin.cool/sayanlofi?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode stats" width="450" />
+  - **N problems** solved · contest rating **R** · patterns & complexity notes: [dsa-cpp](https://github.com/sayanlofi/dsa-cpp)
+
+  ### 🌍 Open Source. Merged, Not Planned   [re-add on first merged PR]
+  | Repo | Merged PR | What I fixed |
+  | :--- | :--- | :--- |
+  | [org/repo](url) | [#123](pr-url) | one-line impact |
+
+  ### ✍️ Engineering Write-ups   [re-add after first post on dev.to]
+  - [How I keep a festive UI smooth on budget Androids](url)
+-->
