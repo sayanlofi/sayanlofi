@@ -30,6 +30,8 @@
 
 ---
 
+<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding animation" />
+
 ### 🚀 Shipped, Not Planned
 
 | Project | What it does | Stack | Receipts |
@@ -54,6 +56,8 @@
 
 ---
 
+<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding animation" />
+
 ### 📊 Consistency
 
 <p align="center">
@@ -63,6 +67,14 @@
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sayanlofi&theme=github-compact&hide_border=true" alt="Contribution graph" width="100%" />
+</p>
+
+---
+
+### 🧩 LeetCode
+ 
+<p align="center">
+  <a href="https://leetcode.com/u/sayanlofi/"><img src="https://leetcard.jacoblin.cool/sayanlofi?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="500" /></a>
 </p>
 
 ---
