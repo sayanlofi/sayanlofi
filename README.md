@@ -1,10 +1,15 @@
 <!--
-  PRIVATE TODO LIST (invisible to visitors):
-  1. Resume badge + the resume line at the bottom: swap in your direct PDF/Drive link
-     (the same URL your portfolio's Resume button opens).
-  2. SabarKotha row: add its live demo link next to Source when deployed.
-  3. Re-add the LeetCode section (snippet at the bottom) at ~200+ solved + a contest rating.
-  4. Re-add Open Source / Write-ups (snippets at the bottom) the day you earn them.
+  PRIVATE TODO (invisible to visitors):
+  1. Swap the Resume badge + the resume line at the bottom to your direct PDF/Drive URL.
+  2. Add SabarKotha's live link in its table row once deployed.
+  3. HERO UPGRADE (5 min, big payoff): real screenshots beat festival photos.
+     a. Open each live app, capture a clean screenshot (Win+Shift+S / Cmd+Shift+4).
+     b. Go to github.com/sayanlofi/sayanlofi > Add file > Upload files.
+        Upload them as badamtala.png and anitalks.png.
+     c. Replace the two hero img src values with:
+        https://raw.githubusercontent.com/sayanlofi/sayanlofi/main/badamtala.png
+        https://raw.githubusercontent.com/sayanlofi/sayanlofi/main/anitalks.png
+  4. LeetCode: at 200+ solved with a contest rating, re-add the big card (snippet at the bottom).
 -->
 
 <p align="center">
@@ -26,7 +31,13 @@
 
 <p align="center">CS undergrad · West Bengal, India — I ship bilingual, mobile-first web products and sharpen DSA in C++.</p>
 
-> **⚡ For recruiters (10 seconds):** [Portfolio + Resume](https://sayanlofi.vercel.app) · Best work: **[Badamtala](https://badamtala.vercel.app)** & **[AniTalks](https://anitalks.vercel.app)** — both live in production · **Open to SDE internships.**
+> **⚡ For recruiters (10 seconds):** [Portfolio + Resume](https://sayanlofi.vercel.app) · Best work: **[Badamtala](https://badamtala.vercel.app)** & **[AniTalks](https://anitalks.vercel.app)** — both live in production · **Open to SDE internships & first-year engineering programs.**
+
+<p align="center">
+  <a href="https://badamtala.vercel.app"><img src="https://raw.githubusercontent.com/sayanlofi/Club_Committee_app/main/Durga/public/images/durga_puja.jpg" width="49%" alt="Badamtala — festival memories" /></a>
+  <a href="https://anitalks.vercel.app"><img src="https://raw.githubusercontent.com/sayanlofi/Anitalks/main/AniTalks/public/logo-mark.png" width="49%" alt="AniTalks" /></a>
+</p>
+<p align="center"><sub>⬆️ Two worlds I built — <b>Badamtala</b> (festival scrapbook) & <b>AniTalks</b> (fandom community). Click either image to open the live app.</sub></p>
 
 ---
 
@@ -65,7 +76,18 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sayanlofi&theme=github-compact&hide_border=true" alt="Contribution graph" width="100%" />
 </p>
 
+### 📈 The Grind, in Public
+
+<p align="center">
+  <a href="https://leetcode.com/u/sayanlofi/"><img src="https://img.shields.io/badge/LeetCode-grinding_in_C%2B%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode — live profile" /></a>
+</p>
+<p align="center"><sub>Early days of the C++ grind — the badge opens my live profile. Check back in six months.</sub></p>
+
 ---
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="260" alt="" />
+</p>
 
 ### 📫 Reach Me
 
@@ -77,11 +99,14 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79C0FF,100:58A6FF&height=110&section=footer" width="100%" alt="" />
 </p>
 
+<!--
   PARKED SECTIONS. Uncomment and fill with REAL data only when earned:
 
-  ### 🧠 Problem Solving (C++)   [re-add at ~200+ solved + contest rating]
-  <img src="https://leetcard.jacoblin.cool/sayanlofi?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode stats" width="450" />
-  - **N problems** solved · contest rating **R** · patterns & complexity notes: [dsa-cpp](https://github.com/sayanlofi/dsa-cpp)
+  ### 🧠 Problem Solving (C++)   [re-add at 200+ solved + contest rating]
+  Note: this card service randomly rate limits. If it ever renders blank, GitHub cached
+  a failed fetch. The badge version above never breaks.
+  <a href="https://leetcode.com/u/sayanlofi/"><img src="https://leetcard.jacoblin.cool/sayanlofi?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode stats" width="450" /></a>
+  - **N problems** solved · contest rating **R** · notes: [dsa-cpp](https://github.com/sayanlofi/dsa-cpp)
 
   ### 🌍 Open Source. Merged, Not Planned   [re-add on first merged PR]
   | Repo | Merged PR | What I fixed |
@@ -89,4 +114,4 @@
   | [org/repo](url) | [#123](pr-url) | one-line impact |
 
   ### ✍️ Engineering Write-ups   [re-add after first post on dev.to]
-  - [How I keep a festive UI smooth on budget Androids](url)
+  - [How I keep a festive
