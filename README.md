@@ -22,8 +22,8 @@
 
 | Project | What it does | Stack | Receipts |
 | :--- | :--- | :--- | :--- |
-| **[PROJECT_1](REPO_LINK_1)** | ONE_LINE_PITCH — who it's for, what problem it kills | Next.js · Node · PostgreSQL | [Live](LIVE_LINK_1) · [Demo](DEMO_LINK_1) · `REAL_METRIC` |
-| **[PROJECT_2](REPO_LINK_2)** | ONE_LINE_PITCH | Next.js · Redis · Docker | [Live](LIVE_LINK_2) · [Demo](DEMO_LINK_2) · `REAL_METRIC` |
+| **[PROJECT_1]([REPO_LINK_1](https://github.com/sayanlofi/Club_Committee_app))** | Our club's emotional digital scrapbook.A warm, nostalgic, mobile-first experience with lightweight, optimized 3D magic. ✂️📸 | Next.js · Node · PostgreSQL | [Live]((https://badamtala.vercel.app/)) · [Demo]((https://badamtala.vercel.app/)) · `REAL_METRIC` |
+| **[PROJECT_2]([REPO_LINK_2](https://github.com/sayanlofi/anitalks))** | AniTalks is a community platform for anime lovers, manga readers, and gaming enthusiasts.One community, countless fandoms, infinite conversations. 💜 | Next.js · Redis · Docker | [Live]((https://anitalks.vercel.app/)) · [Demo]((https://anitalks.vercel.app/)) · `REAL_METRIC` |
 
 <!-- A finished row looks like: | **RateLimiter.dev** | Visual playground comparing token-bucket vs sliding-window limiting | Next.js · Redis | [Live](...) · `1.4k visits/mo, p95 42ms` | -->
 
